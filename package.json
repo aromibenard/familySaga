@@ -1,0 +1,18 @@
+{
+  "name": "familysaga",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "aromi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.0.0"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0"
+  }
+}
